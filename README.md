@@ -101,7 +101,7 @@ As rotas estão em `loja/urls.py` e foram incluídas em `padaria/urls.py`.
 Os templates ficam em `loja/templates/loja/`. O `base.html` tem o cabeçalho, o menu e o rodapé,
 e as outras páginas herdam dele com `{% extends %}`. O CSS está em `loja/static/loja/estilo.css`.
 
-<img width="1905" height="715" alt="Screenshot from 2026-12-03 00-42-22" src="https://github.com/user-attachments/assets/2a0dfc0f-2df6-4e93-8507-c41231f69299" />
+<img width="1919" height="809" alt="Screenshot from 2026-12-03 00-56-55" src="https://github.com/user-attachments/assets/ec6edd32-a6cb-46ea-a69d-ff8f9f01d3fe" />
 <img width="1918" height="1035" alt="Screenshot from 2026-12-03 00-44-28" src="https://github.com/user-attachments/assets/2c04dbe6-e2f5-4689-9fe9-8ab7178c079a" />
 <img width="1919" height="988" alt="Screenshot from 2026-12-03 00-45-13" src="https://github.com/user-attachments/assets/a985397e-0bc0-495b-bf93-cdd4556c75e4" />
 <img width="1919" height="996" alt="Screenshot from 2026-12-03 00-45-25" src="https://github.com/user-attachments/assets/c4039aa7-d1ea-422d-9586-5bbb20d377b1" />
