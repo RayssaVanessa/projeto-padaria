@@ -29,8 +29,7 @@ python3 -m venv venv
 source venv/bin/activate
 pip install django
 ```
-
-> Print: terminal com a instalação do Django.
+<img width="900" height="163" alt="Screenshot from 2026-12-03 00-29-24" src="https://github.com/user-attachments/assets/15e059f8-657b-43e5-940d-36b6647031de" />
 
 ### 2. Criação do projeto e do app
 
@@ -43,7 +42,7 @@ O projeto `padaria` guarda as configurações gerais e o app `loja` contém o si
 Em `padaria/settings.py` o app `loja` foi adicionado em `INSTALLED_APPS` e o idioma foi alterado para `pt-br`
 com fuso horário `America/Sao_Paulo`.
 
-> Print: estrutura de pastas do projeto.
+<img width="281" height="160" alt="Screenshot from 2026-12-03 00-31-04" src="https://github.com/user-attachments/assets/6723a30c-9d82-422e-b0ac-45da150ece7a" />
 
 ### 3. Models (camada de dados)
 
@@ -59,8 +58,9 @@ Depois as tabelas foram criadas no banco SQLite:
 python manage.py makemigrations
 python manage.py migrate
 ```
+<img width="828" height="640" alt="Screenshot from 2026-12-03 00-37-40" src="https://github.com/user-attachments/assets/adc81e76-17ab-4df4-9123-652fdbc9d6cf" />
 
-> Print: código do `models.py` e saída do `migrate`.
+<img width="848" height="481" alt="Screenshot from 2026-12-03 00-36-37" src="https://github.com/user-attachments/assets/578b73c4-1dd6-4674-b959-9bf2b1b2bee5" />
 
 ### 4. Painel administrativo
 
@@ -70,8 +70,8 @@ e ver os pedidos recebidos sem precisar de programação.
 ```bash
 python manage.py createsuperuser
 ```
-
-> Print: tela de pedidos no `/admin`.
+<img width="1919" height="535" alt="Screenshot from 2026-12-03 00-41-23" src="https://github.com/user-attachments/assets/db7c8b31-2acc-4e7c-a151-08fb4e035c95" />
+<img width="1919" height="607" alt="Screenshot from 2026-12-03 00-45-38" src="https://github.com/user-attachments/assets/051f62e9-33c2-458f-9eb1-8887a3aa5006" />
 
 ### 5. Formulário de pedido
 
@@ -97,7 +97,10 @@ As rotas estão em `loja/urls.py` e foram incluídas em `padaria/urls.py`.
 Os templates ficam em `loja/templates/loja/`. O `base.html` tem o cabeçalho, o menu e o rodapé,
 e as outras páginas herdam dele com `{% extends %}`. O CSS está em `loja/static/loja/estilo.css`.
 
-> Prints: página inicial, cardápio, formulário de pedido e confirmação.
+<img width="1905" height="715" alt="Screenshot from 2026-12-03 00-42-22" src="https://github.com/user-attachments/assets/2a0dfc0f-2df6-4e93-8507-c41231f69299" />
+<img width="1918" height="1035" alt="Screenshot from 2026-12-03 00-44-28" src="https://github.com/user-attachments/assets/2c04dbe6-e2f5-4689-9fe9-8ab7178c079a" />
+<img width="1919" height="988" alt="Screenshot from 2026-12-03 00-45-13" src="https://github.com/user-attachments/assets/a985397e-0bc0-495b-bf93-cdd4556c75e4" />
+<img width="1919" height="996" alt="Screenshot from 2026-12-03 00-45-25" src="https://github.com/user-attachments/assets/c4039aa7-d1ea-422d-9586-5bbb20d377b1" />
 
 ### 8. Dados iniciais
 
@@ -105,16 +108,6 @@ O arquivo `loja/fixtures/produtos.json` contém produtos de exemplo, carregados 
 
 ```bash
 python manage.py loaddata produtos
-```
-
-### 9. Hospedagem no GitHub
-
-```bash
-git init
-git add .
-git commit -m "Site da padaria em Django"
-git remote add origin https://github.com/SEU_USUARIO/projeto-padaria.git
-git push -u origin main
 ```
 
 ## Como o site resolve os problemas da padaria
