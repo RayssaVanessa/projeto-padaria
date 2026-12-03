@@ -42,7 +42,7 @@ O projeto `padaria` guarda as configurações gerais e o app `loja` contém o si
 Em `padaria/settings.py` o app `loja` foi adicionado em `INSTALLED_APPS` e o idioma foi alterado para `pt-br`
 com fuso horário `America/Sao_Paulo`.
 
-<img width="281" height="160" alt="Screenshot from 2026-12-03 00-31-04" src="https://github.com/user-attachments/assets/6723a30c-9d82-422e-b0ac-45da150ece7a" />
+<img width="283" height="676" alt="Screenshot from 2026-12-03 00-58-00" src="https://github.com/user-attachments/assets/86a6d578-0c9d-49c4-a7a4-bd7e7d2ffd2b" />
 
 ### 3. Models (camada de dados)
 
@@ -59,7 +59,6 @@ python manage.py makemigrations
 python manage.py migrate
 ```
 <img width="828" height="640" alt="Screenshot from 2026-12-03 00-37-40" src="https://github.com/user-attachments/assets/adc81e76-17ab-4df4-9123-652fdbc9d6cf" />
-
 <img width="848" height="481" alt="Screenshot from 2026-12-03 00-36-37" src="https://github.com/user-attachments/assets/578b73c4-1dd6-4674-b959-9bf2b1b2bee5" />
 
 ### 4. Painel administrativo
@@ -70,13 +69,15 @@ e ver os pedidos recebidos sem precisar de programação.
 ```bash
 python manage.py createsuperuser
 ```
-<img width="1919" height="535" alt="Screenshot from 2026-12-03 00-41-23" src="https://github.com/user-attachments/assets/db7c8b31-2acc-4e7c-a151-08fb4e035c95" />
 <img width="1919" height="607" alt="Screenshot from 2026-12-03 00-45-38" src="https://github.com/user-attachments/assets/051f62e9-33c2-458f-9eb1-8887a3aa5006" />
+<img width="1919" height="590" alt="Screenshot from 2026-12-03 00-56-30" src="https://github.com/user-attachments/assets/3dc61f13-40bb-45fb-94fc-5a155b5c8da8" />
 
 ### 5. Formulário de pedido
 
 Em `loja/forms.py` foi criado o `PedidoForm`, baseado no modelo `Pedido`. Ele mostra apenas produtos
 disponíveis e exige o endereço quando o cliente escolhe entrega.
+
+<img width="1919" height="992" alt="Screenshot from 2026-12-03 01-02-30" src="https://github.com/user-attachments/assets/671072a6-2337-4e9d-9eaa-ecea20f71700" />
 
 ### 6. Views e URLs
 
@@ -91,6 +92,9 @@ Em `loja/views.py` foram criadas as páginas:
 | `/contato/` | `contato` | Endereço e horários |
 
 As rotas estão em `loja/urls.py` e foram incluídas em `padaria/urls.py`.
+
+<img width="1595" height="328" alt="Screenshot from 2026-12-03 01-04-09" src="https://github.com/user-attachments/assets/5fe9add6-f5f0-43e4-9351-3a8b5dc4a720" />
+<img width="1590" height="690" alt="Screenshot from 2026-12-03 01-03-24" src="https://github.com/user-attachments/assets/9862d0b6-31a0-491f-86ca-d2c07cba7df1" />
 
 ### 7. Templates e estilo
 
@@ -109,6 +113,7 @@ O arquivo `loja/fixtures/produtos.json` contém produtos de exemplo, carregados 
 ```bash
 python manage.py loaddata produtos
 ```
+<img width="1375" height="210" alt="Screenshot from 2026-12-03 00-59-36" src="https://github.com/user-attachments/assets/cc2e3ebc-b697-49a3-81f3-046f48c5239d" />
 
 ## Como o site resolve os problemas da padaria
 
