@@ -1,0 +1,22 @@
+{% extends 'loja/base.html' %}
+
+{% block conteudo %}
+<section class="banner">
+    <h2>Sem filas, sem sair de casa!</h2>
+    <p>Faça seu pedido pelo site e retire na padaria ou receba em casa.</p>
+    <a class="botao" href="{% url 'fazer_pedido' %}">Fazer pedido agora</a>
+</section>
+
+<h2>Destaques do dia</h2>
+<div class="produtos">
+    {% for produto in destaques %}
+        <div class="card">
+            <h3>{{ produto.nome }}</h3>
+            <p>{{ produto.descricao }}</p>
+            <p class="preco">R$ {{ produto.preco }}</p>
+        </div>
+    {% empty %}
+        <p>Nenhum produto cadastrado.</p>
+    {% endfor %}
+</div>
+{% endblock %}

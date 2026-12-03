@@ -1,0 +1,29 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Padaria Pão Quente</title>
+    <link rel="stylesheet" href="{% static 'loja/estilo.css' %}">
+</head>
+<body>
+    <header>
+        <h1>🥖 Padaria Pão Quente</h1>
+        <nav>
+            <a href="{% url 'inicio' %}">Início</a>
+            <a href="{% url 'cardapio' %}">Cardápio</a>
+            <a href="{% url 'fazer_pedido' %}">Fazer Pedido</a>
+            <a href="{% url 'contato' %}">Contato</a>
+        </nav>
+    </header>
+
+    <main>
+        {% block conteudo %}{% endblock %}
+    </main>
+
+    <footer>
+        <p>Padaria Pão Quente &copy; 2026 - Pão fresquinho todo dia</p>
+    </footer>
+</body>
+</html>

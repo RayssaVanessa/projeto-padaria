@@ -1,0 +1,8 @@
+[
+  {"model": "loja.produto", "pk": 1, "fields": {"nome": "Pão Francês", "descricao": "Crocante por fora e macio por dentro (unidade).", "preco": "0.80", "disponivel": true}},
+  {"model": "loja.produto", "pk": 2, "fields": {"nome": "Pão de Queijo", "descricao": "Feito com queijo minas (unidade).", "preco": "2.50", "disponivel": true}},
+  {"model": "loja.produto", "pk": 3, "fields": {"nome": "Bolo de Cenoura", "descricao": "Com cobertura de chocolate (fatia).", "preco": "6.00", "disponivel": true}},
+  {"model": "loja.produto", "pk": 4, "fields": {"nome": "Pão Integral", "descricao": "Pão de forma integral (pacote).", "preco": "9.90", "disponivel": true}},
+  {"model": "loja.produto", "pk": 5, "fields": {"nome": "Sonho", "descricao": "Recheado com creme de baunilha.", "preco": "5.00", "disponivel": true}},
+  {"model": "loja.produto", "pk": 6, "fields": {"nome": "Café com Leite", "descricao": "Copo de 300ml.", "preco": "4.50", "disponivel": true}}
+]

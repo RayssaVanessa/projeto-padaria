@@ -1,0 +1,17 @@
+{% extends 'loja/base.html' %}
+
+{% block conteudo %}
+<h2>Cardápio</h2>
+<div class="produtos">
+    {% for produto in produtos %}
+        <div class="card">
+            <h3>{{ produto.nome }}</h3>
+            <p>{{ produto.descricao }}</p>
+            <p class="preco">R$ {{ produto.preco }}</p>
+            <a class="botao" href="{% url 'fazer_pedido' %}?produto={{ produto.id }}">Pedir</a>
+        </div>
+    {% empty %}
+        <p>Nenhum produto disponível.</p>
+    {% endfor %}
+</div>
+{% endblock %}

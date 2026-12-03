@@ -1,0 +1,16 @@
+{% extends 'loja/base.html' %}
+
+{% block conteudo %}
+<div class="confirmacao">
+    <h2>Pedido nº {{ pedido.id }} recebido!</h2>
+    <p>Obrigado, {{ pedido.cliente }}.</p>
+    <p>{{ pedido.quantidade }}x {{ pedido.produto.nome }}</p>
+    <p class="preco">Total: R$ {{ pedido.total }}</p>
+    {% if pedido.tipo == 'entrega' %}
+        <p>Seu pedido será entregue em: {{ pedido.endereco }}</p>
+    {% else %}
+        <p>Seu pedido estará pronto para retirada no balcão de pedidos online, sem fila.</p>
+    {% endif %}
+    <a class="botao" href="{% url 'inicio' %}">Voltar ao início</a>
+</div>
+{% endblock %}
